@@ -3,3 +3,9 @@ node_modules/
 .next/
 .swc/
 .*.env
+
+# local env, OS and build artifacts
+.env
+.env*.local
+.DS_Store
+*.tsbuildinfo
