@@ -23,9 +23,9 @@ export default function Home() {
         </h2>
         <div className="max-w-lg">
           <p>
-            Currently a Growth Engineer @{" "}
+            Currently a UX Engineer @{" "}
             <a className="underline text-blue-500" href="https://pipe.com">
-              Pipe
+              Verily former Growth Engineer @ Pipe
             </a>
             . I get a kick out of working on tech that helps businesses get the
             capital they need, when they need it.
