@@ -23,10 +23,11 @@ export default function Home() {
         </h2>
         <div className="max-w-lg">
           <p>
-            Currently a {" "}
+            Currently a{" "}
             <a className="underline text-blue-500" href="https://verily.com">
               UX Engineer @ Verily Health
             </a>
+            , formerly a{" "}
             <a className="underline text-blue-500" href="https://pipe.com">
               Growth Engineer @ Pipe
             </a>
